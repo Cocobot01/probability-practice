@@ -1,0 +1,39 @@
+# Probability practice
+
+I'm learning probability from the basics for quant research interviews. Each problem here has my working and a short Python script that checks the answer.
+
+I work with Claude as a tutor. I solve the problem first, then Claude marks it, writes the check and adds it here. Anything labelled "Tutor's note" is Claude's explanation.
+
+## Progress
+
+| Topic | Solved |
+| --- | --- |
+| Counting | 1 |
+| Conditional probability | 0 |
+| Bayes | 0 |
+| Random variables | 0 |
+| Expectation | 0 |
+| Variance | 0 |
+| Common distributions | 0 |
+| Joint distributions | 0 |
+| Covariance | 0 |
+| Law of large numbers | 0 |
+| Central limit theorem | 0 |
+| Markov chains | 0 |
+| Random walks | 0 |
+| Martingales | 0 |
+| **Total** | **1** |
+
+## Solved problems
+
+| No. | Problem | Topic | Source | Date |
+| --- | --- | --- | --- | --- |
+| 1 | [Fantasy basketball team](counting/01-fantasy-basketball-team.md) | Counting | Khan Academy | 28 Dec 2026 |
+
+## Running a check
+
+The scripts need Python 3.8 or later and nothing else.
+
+```
+python counting/01_fantasy_basketball_team.py
+```
