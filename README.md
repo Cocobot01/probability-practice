@@ -8,7 +8,7 @@ I work with Claude as a tutor. I solve the problem first, then Claude marks it, 
 
 | Topic | Solved |
 | --- | --- |
-| Counting | 4 |
+| Counting | 5 |
 | Conditional probability | 0 |
 | Bayes | 0 |
 | Random variables | 0 |
@@ -22,7 +22,7 @@ I work with Claude as a tutor. I solve the problem first, then Claude marks it, 
 | Markov chains | 0 |
 | Random walks | 0 |
 | Martingales | 0 |
-| **Total** | **4** |
+| **Total** | **5** |
 
 ## Solved problems
 
@@ -32,6 +32,7 @@ I work with Claude as a tutor. I solve the problem first, then Claude marks it, 
 | 2 | [Create your own pizza](counting/02-create-your-own-pizza.md) | Counting | Khan Academy | 28 Dec 2026 |
 | 3 | [PINs with four different digits](counting/03-pin-with-four-different-digits.md) | Counting | Study plan | 28 Dec 2026 |
 | 4 | [Six people in a line](counting/04-six-people-in-a-line.md) | Counting | Study plan | 28 Dec 2026 |
+| 5 | [President and vice president, or a committee?](counting/05-president-or-committee.md) | Counting | Study plan | 28 Dec 2026 |
 
 ## Running a check
 
