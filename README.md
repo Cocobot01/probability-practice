@@ -8,7 +8,7 @@ I work with Claude as a tutor. I solve the problem first, then Claude marks it, 
 
 | Topic | Solved |
 | --- | --- |
-| Counting | 8 |
+| Counting | 9 |
 | Conditional probability | 0 |
 | Bayes | 0 |
 | Random variables | 0 |
@@ -22,7 +22,7 @@ I work with Claude as a tutor. I solve the problem first, then Claude marks it, 
 | Markov chains | 0 |
 | Random walks | 0 |
 | Martingales | 0 |
-| **Total** | **8** |
+| **Total** | **9** |
 
 ## Solved problems
 
@@ -36,6 +36,7 @@ I work with Claude as a tutor. I solve the problem first, then Claude marks it, 
 | 6 | [A drink and a snack](counting/06-cafe-drink-and-snack.md) | Counting | Study plan | 28 Dec 2026 |
 | 7 | [Five flips, exactly two heads](counting/07-five-flips-two-heads.md) | Counting | Study plan | 28 Dec 2026 |
 | 8 | [Arrangements of LEVEL](counting/08-arrangements-of-level.md) | Counting | Study plan | 28 Dec 2026 |
+| 9 | [Three dice, all different](counting/09-three-dice-all-different.md) | Counting | Study plan | 29 Dec 2026 |
 
 ## Running a check
 
