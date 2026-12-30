@@ -8,7 +8,7 @@ I work with Claude as a tutor. I solve the problem first, then Claude marks it, 
 
 | Topic | Solved |
 | --- | --- |
-| Counting | 12 |
+| Counting | 13 |
 | Conditional probability | 0 |
 | Bayes | 0 |
 | Random variables | 0 |
@@ -22,7 +22,7 @@ I work with Claude as a tutor. I solve the problem first, then Claude marks it, 
 | Markov chains | 0 |
 | Random walks | 0 |
 | Martingales | 0 |
-| **Total** | **12** |
+| **Total** | **13** |
 
 ## Solved problems
 
@@ -40,6 +40,7 @@ I work with Claude as a tutor. I solve the problem first, then Claude marks it, 
 | 10 | [Five cards, all the same suit](counting/10-five-cards-same-suit.md) | Counting | Study plan | 29 Dec 2026 |
 | 11 | [Seven seats, two people apart](counting/11-seven-seats-two-apart.md) | Counting | Study plan | 30 Dec 2026 |
 | 12 | [Identical coins into boxes](counting/12-coins-into-boxes.md) | Counting | Study plan | 30 Dec 2026 |
+| 13 | [Grid paths that avoid the middle](counting/13-grid-paths-avoiding-the-middle.md) | Counting | Study plan | 30 Dec 2026 |
 
 ## Running a check
 
